@@ -10,7 +10,7 @@ on:
 jobs:
   create-release-and-publish:
     if: github.event.pull_request.merged == true && github.event.pull_request.user.login == github.repository_owner
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment:
       name: PyPI
       url: https://pypi.org/p/scrapling
